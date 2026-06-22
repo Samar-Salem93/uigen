@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_in_Chrome__*",
+      "mcp__Claude_Preview__*",
+      "mcp__Control_Chrome__*",
+      "mcp__computer-use__*",
+      "mcp__playwright__*"
+    ]
+  }
+}
